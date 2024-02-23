@@ -46,7 +46,7 @@ mv cred.php image.jpg index.html /var/ww/html/
 * Make the website available for browsing.
 
 ```
-service apache2 star
+service apache2 start
 service apache2 status
 ```
 
