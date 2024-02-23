@@ -38,7 +38,7 @@ rm *
 
 ```
 cd /root/Desktop/webpage/
-mv cred.php image.jpg index.html /var/ww/html/
+mv cred.php image.jpg index.html /var/www/html/
 ```
 
 ## Step 3
